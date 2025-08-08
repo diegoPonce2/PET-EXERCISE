@@ -31,5 +31,8 @@ function getPetExerciseInfo(tipoMascota, edad){
         }
     }
 
+    return "Tipo de mascota inválida";
+
+    
 
 }
