@@ -1,7 +1,7 @@
 function getPetExerciseInfo(tipoMascota, edad){
      tipoMascota = tipoMascota.toLowerCase();
 
-     if (tipoMascota === "perro") {
+    if (tipoMascota === "perro") {
         if (edad < 1) {
             return "Los cachorros necesitan pequeñas y frecuentes sesiones de juego";
         } else if (edad <= 7) {
@@ -11,5 +11,16 @@ function getPetExerciseInfo(tipoMascota, edad){
         }
     }
 
+    if (tipoMascota === "gato") {
+        if (edad < 1) {
+            return "Los gatitos necesitan frecuentes sesiones de juego";
+        } else if (edad <= 7) {
+            return "Los gatos a esta edad necesitan jugar diariamente";
+        } else {
+            return "Los gatos viejos necesitan sesiones de juego más cortas";
+        }
+    }
+
+    
 
 }
