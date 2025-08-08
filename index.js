@@ -21,6 +21,15 @@ function getPetExerciseInfo(tipoMascota, edad){
         }
     }
 
-    
+    if (tipoMascota === "ave") {
+        if (edad < 1) {
+            return "Las aves jóvenes necesitan mucho espacio para volar";
+        } else if (edad <= 7) {
+            return "Las aves necesitan jugar diariamente y un lugar para volar";
+        } else {
+            return "Las aves mayores necesitan descansar más, pero siguen ocupando un lugar para volar";
+        }
+    }
+
 
 }
