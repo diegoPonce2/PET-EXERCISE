@@ -33,6 +33,9 @@ function getPetExerciseInfo(tipoMascota, edad){
 
     return "Tipo de mascota inválida";
 
-    
-
 }
+
+console.log(getPetExerciseInfo("perro", 0.5));
+console.log(getPetExerciseInfo("gato", 4));
+console.log(getPetExerciseInfo("ave", 9));
+console.log(getPetExerciseInfo("hamster", 2));
